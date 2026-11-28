@@ -247,6 +247,7 @@ sudo bash setup_backup.sh
 #ulimit -Hn 900000
 #ulimit -c unlimited
 # setup the service for systemctl
+sudo cp notify-email@.service /etc/systemd/system/notify-email@.service
 sudo cp bangdb.service /etc/systemd/system/bangdb.service
 sudo mkdir /var/run/bangdb
 sudo chown -R bangdb:bangdb /var/run/bangdb
